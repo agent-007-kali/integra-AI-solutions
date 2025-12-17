@@ -1,0 +1,694 @@
+
+<<<<<<< SEARCH
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+    <title>Integra AI: Easy AI Integration for Websites | Chatbots,
+Personalization & More</title>
+    <meta name="description" content="Turn your website into an
+AI-powered revenue machine with Integra AI. Easy integration for local
+businesses, SaaS, and e-commerce.">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/al
+l.min.css">
+    <link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;50
+0;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        :root {
+            --deep-blue: #0A2540;
+            --electric-blue: #00BFFF;
+            --light-gray: #f8f9fa;
+            --dark-gray: #6c757d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--deep-blue);
+            scroll-behavior: smooth;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3, h4 {
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--electric-blue);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #0099cc;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 191, 255, 0.3);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        nav {
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--deep-blue);
+        }
+
+        .logo span {
+            color: var(--electric-blue);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a:hover {
+            color: var(--electric-blue);
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 180px;
+            background: linear-gradient(135deg, rgba(10,37,64,0.95)
+0%, rgba(0,175,255,0.9) 100%),
+url('https://images.unsplash.com/photo-1677442136019-21780ecad995?ixli
+b=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&a
+uto=format&fit=crop&w=1632&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Features Section */
+        .features {
+            background-color: var(--light-gray);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px,
+1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--electric-blue);
+            margin-bottom: 20px;
+        }
+
+        /* How It Works */
+        .steps {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background-color: var(--electric-blue);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--light-gray);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px,
+1fr));
+            gap: 30px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .testimonial::before {
+            content: '"';
+            font-size: 5rem;
+            color: var(--electric-blue);
+            opacity: 0.2;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+        }
+
+        .client-info {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .client-info img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+
+        /* Pricing */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px,
+1fr));
+            gap: 30px;
+        }
+
+        .price-card {
+            background: white;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .price-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--electric-blue);
+            box-shadow: 0 10px 30px rgba(0, 191, 255, 0.1);
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--electric-blue);
+            margin: 20px 0;
+        }
+
+        /* Contact Form */
+        .contact {
+            background: linear-gradient(135deg, var(--deep-blue) 0%,
+#152a43 100%);
+            color: white;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            font-family: inherit;
+        }
+
+        textarea {
+            height: 150px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #061928;
+            color: white;
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,
+1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--electric-blue);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Integra<span>AI</span></div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="fade-in">Turn Your Website into an AI-Powered
+Revenue Machine — Without Starting Over</h1>
+            <p class="fade-in">AI web solutions for local business,
+SaaS & e‑commerce</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary fade-in">Get
+Started Free</a>
+                <a href="#contact" class="btn fade-in"
+style="background: white; color: var(--deep-blue); margin-left:
+15px;">Book a Demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title fade-in">Transform Your Site with
+Powerful AI</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>AI Chatbots</h3>
+                    <p>24/7 intelligent support that captures leads
+and converts visitors</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <h3>Personalization</h3>
+                    <p>Dynamic content and recommendations tailored to
+each visitor</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Automation</h3>
+                    <p>Workflow automation and abandoned cart
+recovery</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Predictive Analytics</h3>
+                    <p>Data-driven insights to boost conversions and
+sales</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title fade-in">Simple Integration,
+Powerful Results</h2>
+            <div class="steps">
+                <div class="step fade-in">
+                    <div class="step-number">1</div>
+                    <h3>Connect Your Site</h3>
+                    <p>Add a simple script tag or install our
+plugin</p>
+                </div>
+                <div class="step fade-in">
+                    <div class="step-number">2</div>
+                    <h3>Choose AI Features</h3>
+                    <p>Select from our suite of AI-powered tools</p>
+                </div>
+                <div class="step fade-in">
+                    <div class="step-number">3</div>
+                    <h3>Launch in Minutes</h3>
+                    <p>Customize settings and go live instantly</p>
+                </div>
+                <div class="step fade-in">
+                    <div class="step-number">4</div>
+                    <h3>See Results</h3>
+                    <p>Track increased revenue in your dashboard</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title fade-in">Proven Results Across
+Industries</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial fade-in">
+                    <p>"Integra AI increased our online bookings by
+35% in just 2 months. Their chatbots handle 80% of customer inquiries
+automatically!"</p>
+                    <div class="client-info">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <p>Owner, Local Restaurant</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial fade-in">
+                    <p>"The personalization features doubled our SaaS
+trial-to-paid conversions. Implementation was seamless with our
+existing WordPress site."</p>
+                    <div class="client-info">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>CTO, SaaS Platform</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial fade-in">
+                    <p>"Our e-commerce store reduced cart abandonment
+by 65% thanks to Integra's predictive analytics and automated recovery
+sequences."</p>
+                    <div class="client-info">
+                        <div>
+                            <h4>Emma Williams</h4>
+                            <p>E-commerce Director</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title fade-in">Simple, Transparent
+Pricing</h2>
+            <div class="pricing-grid">
+                <div class="price-card fade-in">
+                    <h3>Starter</h3>
+                    <div class="price">$99<span>/mo</span></div>
+                    <ul>
+                        <li>AI Chatbot</li>
+                        <li>Basic Personalization</li>
+                        <li>Website Analytics</li>
+                        <li>Email Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get
+Started</a>
+                </div>
+                <div class="price-card fade-in">
+                    <h3>Professional</h3>
+                    <div class="price">$299<span>/mo</span></div>
+                    <ul>
+                        <li>Everything in Starter</li>
+                        <li>Advanced Personalization</li>
+                        <li>Abandoned Cart Recovery</li>
+                        <li>Priority Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get
+Started</a>
+                </div>
+                <div class="price-card fade-in">
+                    <h3>Enterprise</h3>
+                    <div class="price">Custom</div>
+                    <ul>
+                        <li>Dedicated AI Team</li>
+                        <li>Predictive Analytics</li>
+                        <li>Custom Integrations</li>
+                        <li>24/7 Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Contact
+Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Ready to Transform Your
+Website?</h2>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group fade-in">
+                        <input type="text" placeholder="Your Name"
+required>
+                    </div>
+                    <div class="form-group fade-in">
+                        <input type="email" placeholder="Your Email"
+required>
+                    </div>
+                    <div class="form-group fade-in">
+                        <input type="text" placeholder="Website URL"
+required>
+                    </div>
+                    <div class="form-group fade-in">
+                        <textarea placeholder="Tell us about your
+business"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary
+fade-in">Schedule Free AI Audit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>Integra AI</h3>
+                    <p>AI web solutions for local business, SaaS &
+e‑commerce</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab
+fa-linkedin"></i></a>
+                        <a href="#"><i class="fab
+fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How It
+Works</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i>
+hello@integraai.com</li>
+                        <li><i class="fas fa-phone"></i> (888)
+123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> San
+Francisco, CA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Integra AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for animations and mobile menu
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const mobileMenu = document.querySelector('.mobile-menu');
+            const navLinks = document.querySelector('.nav-links');
+
+            mobileMenu.addEventListener('click', () => {
+                navLinks.style.display = navLinks.style.display ===
+'flex' ? 'none' : 'flex';
+            });
+
+            // Scroll animations
+            const fadeElements =
+document.querySelectorAll('.fade-in');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            fadeElements.forEach(element => {
+                observer.observe(element);
+            });
+
+            // Form submission
+            const contactForm =
+document.getElementById('contactForm');
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your inquiry! Our team will
+contact you shortly.');
+                contactForm.reset();
+            });
+        });
+    </script>
+</body>
+</html>
+>>>>>>> REPLACE
